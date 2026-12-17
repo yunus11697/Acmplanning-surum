@@ -1,6 +1,6 @@
 # ACM Planning sürüm bilgisi: panel günde bir kez okur. Elle değiştirmeyin; tools/yayinla.sh yazar.
-surum=3.15.0
+surum=3.16.0
 indir=https://github.com/yunus11697/Acmplanning-surum
-sha256=f7930adcf5b0b942026077004c1cc1b24126930801787b8cb2c275203d2fae4c
-not=Kaset Stüdyosu (resimli galeri, 3B, kaydırıcılar, üst menü, Teşhis, Malzeme ayarları); Levha'da köşe L kanal seçeneği (tek derzli kulaksız ve çift derz); Edge ve Levha'da Basit / Usta görünümü; bozuk koordinat ve ölçü korumaları ve birçok düzeltme.
-tarih=2026-12-04
+sha256=f62697c0c29b76a2da2f3fbb4eac5b4221649eb1bff40fb12b4cb806b88ba8df
+not=Menfez yarıkları iç kesim sayılır; kesim föyü, poz listesi ve etiketlerde ortak poz anahtarı; tek Ctrl+Z ile geri al; Levha'da köşe kesim kenarı derzi (135°); fire deposu eşleştirmesi; Kaset Stüdyosu'nda Mashrabiya ve Delikli kaset, 3B'de üçgenler tek sıra; kesim ayarı değişince plan yenilenir; DXF ve tabela/faset düzeltmeleri ve çok sayıda hata düzeltmesi.
+tarih=2026-12-17
