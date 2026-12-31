@@ -1,6 +1,6 @@
 # ACM Planning sürüm bilgisi: panel günde bir kez okur. Elle değiştirmeyin; tools/yayinla.sh yazar.
-surum=3.16.0
-indir=https://github.com/yunus11697/Acmplanning-surum
-sha256=f62697c0c29b76a2da2f3fbb4eac5b4221649eb1bff40fb12b4cb806b88ba8df
-not=Menfez yarıkları iç kesim sayılır; kesim föyü, poz listesi ve etiketlerde ortak poz anahtarı; tek Ctrl+Z ile geri al; Levha'da köşe kesim kenarı derzi (135°); fire deposu eşleştirmesi; Kaset Stüdyosu'nda Mashrabiya ve Delikli kaset, 3B'de üçgenler tek sıra; kesim ayarı değişince plan yenilenir; DXF ve tabela/faset düzeltmeleri ve çok sayıda hata düzeltmesi.
-tarih=2026-12-17
+surum=3.17.0
+indir=https://github.com/yunus11697/Acmplanning-surum/
+sha256=9b38342b5d995666cdcd9e3f3cf63cfe7a83f3ba6c16c467b8060d50426c7eb0
+not=Kaset Stüdyosu'nda onlarca yeni aile, kolon ve saksı kaplaması, çizimden ve 3B dosyadan kaset, duvar ölçüsünden kaset sayısı ve montaj planı; levhaya sığmayan açılımda levha önerisi ve bölme; yapay zekâ komutu resimden okur, müşteri adı, fiyat ve sipariş notu gönderilmez; çok delikli parçada hızlı yerleşim, bozulan parçayı yeniden kes; mm ayarı, açılım ve uyarı düzeltmeleri. Yeni ailelerde önce numune kesip katlayın.
+tarih=2026-12-31
